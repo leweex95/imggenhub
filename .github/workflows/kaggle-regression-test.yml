@@ -68,7 +68,7 @@ jobs:
         shell: powershell
         run: |
           # Install Poetry using pip (more reliable than the installer script)
-          python -m pip install poetry==2.2.1
+          python -m pip install poetry==2.5.1
           # Add Poetry to PATH
           $poetryPath = python -c "import sys; print(sys.executable.replace('python.exe', 'Scripts'))"
           $env:PATH = "$poetryPath;$env:PATH"
@@ -87,7 +87,7 @@ jobs:
         if: runner.os != 'Windows'
         uses: snok/install-poetry@v1
         with:
-          version: 2.2.1
+          version: 2.5.1
 
       - name: Install dependencies (Windows)
         if: runner.os == 'Windows'
